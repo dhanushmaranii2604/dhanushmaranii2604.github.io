@@ -11,10 +11,15 @@ skills:{"ERP":["Ginesys ERP","Ginesys POS","Ginesys Care","ERP support"],"IT sup
 ach:[["Ginesys bulk user creation automation","Automated user creation with site assignment in Ginesys ERP (Admin > Security > Users), replacing repetitive manual entry.","Cuts setup time and removes data-entry errors when onboarding many store users."]],
 projects:[
 {f:1,c:"AI and automation",n:"ERPGuard AI",d:"Intelligent ERP monitoring and automation to catch issues early and cut repetitive support work.",st:"In progress",pr:"ERP support teams find errors only after stores raise tickets, and repeat the same manual fixes.",ft:["Monitors ERP activity and flags issues before they become tickets","Automates repetitive support tasks"],t:["Python","AI integration","ERP monitoring","Automation"],u:"https://github.com/dhanushmaranii2604/erpguard-ai"},
-{c:"AI and automation",n:"Dukaan Copilot",d:"AI Sales and Stock Assistant for retail operations, built in Python.",t:["Python","AI integration","Business automation","Retail operations"],u:"https://github.com/dhanushmaranii2604/retailiq-app"},
+
+{c:"AI and automation",n:"Dukaan Copilot",d:"AI Sales and Stock Assistant for retail operations, built in Python.",t:["Python","AI integration","Business automation","Retail operations"],u:"https://github.com/dhanushmaranii2604/retailiq-app",img:["./retailiq1.png","./retailiq2.png","./retailiq3.png","./retailiq4.png"]},
+
 {f:1,c:"Data and BI",n:"Sales Forecasting & BI Dashboard",d:"SQL analysis, Python data cleaning and a Power BI dashboard for sales performance.",ft:["SQL analysis (SELECT, WHERE, GROUP BY, JOIN) to explore revenue trends and product performance","Python scripts to clean and transform sales data","Power BI dashboard showing sales by region and product with KPI cards"],t:["Python","SQL","Power BI","Sales analytics","Forecasting"],u:"https://github.com/dhanushmaranii2604/Sales-Forecasting-Business-Intelligence-"},
+
 {f:1,c:"Machine learning",n:"Visual Plant Disease Diagnosis",d:"MCA project at NMIT: a deep learning leaf-image classifier with a Flask web app.",ft:["Deep learning image classifier trained on the PlantVillage dataset","Image resizing, normalization and augmentation to improve accuracy","Flask web app: upload a leaf image and get a disease prediction with suggested remedies"],t:["Python","Machine learning","Deep learning","TensorFlow","Flask","MySQL"],u:"https://github.com/dhanushmaranii2604/plant-disease-detection"},
+
 {c:"Software",n:"Incident Management System",d:"Real-time incident management with a live React dashboard.",ft:["Real-time signal ingestion (10k/sec) and debouncing","Strategy and State design patterns","React dashboard with live WebSocket updates"],t:["JavaScript","React","MongoDB","PostgreSQL","Redis"],u:"https://github.com/dhanushmaranii2604/incident-management-system"},
+
 {c:"Web",n:"Digibhem",d:"Web project built with HTML.",t:["HTML"],u:"https://github.com/dhanushmaranii2604/Digibhem"}],
 certs:[["Data Analytics Essentials","Cisco Networking Academy"],["Data Visualization: Empowering Business with Effective Insights","Forage"],["Google Cloud Computing Foundations","NPTEL","Credential ID NPTEL24CS131S552806127"],["Introduction to DevOps Tools","Simplilearn","Credential ID 7649959"]],
 /* Blog posts: {t:"Title",d:"2026-12-01",c:"Category",b:["Paragraph 1","Paragraph 2"]} */
