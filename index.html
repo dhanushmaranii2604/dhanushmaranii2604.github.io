@@ -2,27 +2,27 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Dhanush M | ERP and Application Support Engineer, Bengaluru</title>
+  
   <meta name="description" content="Dhanush M, IT Support Executive in Bengaluru: L1/L2 Ginesys ERP and POS support, SQL and Power BI reporting. Open to ERP and application support roles.">
   
-  <!-- Open Graph / SEO -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Dhanush M | ERP and Application Support Engineer, Bengaluru">
   <meta property="og:description" content="Dhanush M, IT Support Executive in Bengaluru: L1/L2 Ginesys ERP and POS support, SQL and Power BI reporting. Open to ERP and application support roles.">
+  
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Dhanush M | ERP and Application Support Engineer">
   <meta name="twitter:description" content="IT Support Executive in Bengaluru: L1/L2 Ginesys ERP and POS support, SQL and Power BI reporting.">
 
-  <!-- Favicon -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%233b82f6%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-size=%2728%27 font-family=%27sans-serif%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23ffffff%27%3EDM%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%234fd1c0%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-size=%2728%27 font-family=%27Georgia%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%2306231f%27%3EDM%3C/text%3E%3C/svg%3E">
+  
+  <style>
+    body { background-color: #05060a; color: #cbd5e1; margin: 0; }
+  </style>
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-
-  <!-- Structured Data (SEO) -->
+  <link rel="stylesheet" href="style.css">
+  
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,344 +34,24 @@
     "alumniOf": "Nitte Meenakshi Institute of Technology",
     "email": "dhanushmaranii@gmail.com",
     "address": { "@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN" },
-    "sameAs": ["https://github.com/dhanushmaranii2604", "https://www.linkedin.com/in/dhanush-thetechie/"]
+    "sameAs": [ "https://github.com/dhanushmaranii2604", "https://www.linkedin.com/in/dhanush-thetechie/" ]
   }
   </script>
-
-  <style>
-    /* =========================================
-       CSS VARIABLES & RESET
-    ========================================= */
-    :root {
-      --bg: #05060a;
-      --surface: #0b1220;
-      --border: #1e293b;
-      --text: #cbd5e1;
-      --text-muted: #94a3b8;
-      --white: #ffffff;
-      --electric: #3b82f6;
-      --violet: #8b5cf6;
-    }
-
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      background-color: var(--bg);
-      color: var(--text);
-      font-family: 'Inter', sans-serif;
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-    h1, h2, h3, h4 { font-family: 'Space Grotesk', sans-serif; color: var(--white); font-weight: 700; }
-    a { text-decoration: none; color: inherit; transition: 0.3s ease; }
-    ul { list-style: none; }
-
-    /* =========================================
-       LAYOUT UTILITIES
-    ========================================= */
-    .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
-    .section { padding: 80px 0; }
-    .section-title { font-size: 2rem; margin-bottom: 10px; }
-    .section-eyebrow { color: var(--electric); font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px; }
-    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-    .card {
-      background: rgba(11, 18, 32, 0.6);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 24px;
-      transition: 0.3s ease;
-    }
-    .card:hover { border-color: rgba(59, 130, 246, 0.5); transform: translateY(-4px); }
-    .badge {
-      display: inline-block; padding: 4px 12px; border-radius: 99px;
-      border: 1px solid var(--border); font-size: 0.75rem; color: var(--text-muted);
-      margin: 0 6px 6px 0;
-    }
-
-    /* =========================================
-       NAVBAR & HERO
-    ========================================= */
-    header {
-      position: sticky; top: 0; z-index: 50;
-      background: rgba(5, 6, 10, 0.8); backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav-inner { display: flex; justify-content: space-between; align-items: center; height: 70px; }
-    .logo { font-family: 'Space Grotesk', sans-serif; font-size: 1.2rem; font-weight: 700; color: var(--white); }
-    .logo span { color: var(--electric); }
-    .nav-links { display: flex; gap: 24px; }
-    .nav-links a { font-size: 0.9rem; color: var(--text-muted); }
-    .nav-links a:hover { color: var(--white); }
-
-    .hero { text-align: center; padding: 120px 24px; position: relative; }
-    .hero::before {
-      content: ''; position: absolute; top: -100px; left: 50%; transform: translateX(-50%);
-      width: 600px; height: 400px; background: rgba(59, 130, 246, 0.15);
-      filter: blur(100px); border-radius: 50%; z-index: -1;
-    }
-    .hero h1 { font-size: 3.5rem; margin-bottom: 16px; line-height: 1.1; }
-    .hero p { font-size: 1.1rem; color: var(--text-muted); max-width: 600px; margin: 0 auto 32px; }
-    
-    .btn {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 12px 24px; border-radius: 99px; font-weight: 600; font-size: 0.9rem; cursor: pointer;
-    }
-    .btn-primary { background: var(--electric); color: var(--white); border: none; }
-    .btn-primary:hover { background: #2563eb; }
-    .btn-outline { border: 1px solid var(--border); color: var(--white); background: transparent; }
-    .btn-outline:hover { border-color: var(--electric); }
-
-    /* =========================================
-       SKILLS & TIMELINE
-    ========================================= */
-    .timeline-item { margin-bottom: 24px; padding-left: 20px; border-left: 2px solid var(--border); position: relative; }
-    .timeline-item::before {
-      content: ''; position: absolute; left: -6px; top: 6px; width: 10px; height: 10px;
-      background: var(--electric); border-radius: 50%;
-    }
-    .timeline-item h3 { font-size: 1.1rem; margin-bottom: 4px; }
-    .timeline-meta { font-size: 0.85rem; color: var(--electric); margin-bottom: 8px; font-weight: 500; }
-    .timeline-item ul { padding-left: 16px; list-style: disc; font-size: 0.9rem; color: var(--text-muted); }
-    
-    /* =========================================
-       PROJECTS & GITHUB
-    ========================================= */
-    .project-title { font-size: 1.2rem; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; }
-    .project-desc { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 16px; height: 60px; }
-    .project-links { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; }
-    .project-links a { color: var(--electric); font-size: 0.85rem; font-weight: 600; }
-    .project-links a:hover { color: var(--white); }
-    
-    .repo-card { padding: 16px; display: block; }
-    .repo-name { font-weight: 600; color: var(--white); margin-bottom: 4px; }
-    .repo-desc { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 12px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-    .repo-stats { display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--text-muted); }
-
-    /* =========================================
-       FOOTER
-    ========================================= */
-    footer { border-top: 1px solid var(--border); padding: 40px 0; text-align: center; font-size: 0.9rem; color: var(--text-muted); }
-    
-    /* Responsive */
-    @media (max-width: 768px) {
-      .grid-2, .grid-3 { grid-template-columns: 1fr; }
-      .hero h1 { font-size: 2.5rem; }
-      .nav-links { display: none; }
-    }
-  </style>
 </head>
 
 <body data-page="home">
+  <header id="hd"></header>
+  <main id="app">
+    <noscript>
+      <p style="padding:24px">
+        Dhanush M, ERP and Application Support Engineer, Bengaluru. dhanushmaranii@gmail.com. 
+        Please enable JavaScript to view this site.
+      </p>
+    </noscript>
+  </main>
+  <footer id="ft"></footer>
 
-  <!-- NAVBAR -->
-  <header>
-    <div class="container nav-inner">
-      <a href="#" class="logo">Dhanush<span>.</span></a>
-      <nav class="nav-links">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#github">GitHub</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <!-- HERO SECTION -->
-  <section class="hero container">
-    <p class="section-eyebrow">IT Support Executive · ERP & Application Support</p>
-    <h1>Dhanush M.</h1>
-    <p>I support Ginesys ERP and POS for retail clients, resolve tickets within SLA, and build automation and reporting with SQL, Power BI and Python.</p>
-    <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
-      <a href="https://github.com/dhanushmaranii2604" target="_blank" class="btn btn-primary">GitHub</a>
-      <a href="https://linkedin.com/in/dhanush-thetechie" target="_blank" class="btn btn-outline">LinkedIn</a>
-      <a href="Dhanush_M_Resume.pdf" download class="btn btn-outline">Download Resume</a>
-    </div>
-  </section>
-
-  <!-- ABOUT SECTION -->
-  <section id="about" class="section container">
-    <p class="section-eyebrow">About</p>
-    <h2 class="section-title">Background & Focus</h2>
-    <div class="grid-2" style="margin-top: 30px;">
-      <div>
-        <p style="color: var(--text-muted); margin-bottom: 16px;">I work as an IT Support Executive at Wildfox Business Advocacy, supporting Ginesys ERP and POS for retail clients. I resolve tickets within SLA, reconcile data, and build small automation and reporting tools that reduce manual work.</p>
-        <p style="color: var(--text-muted);">I'm growing toward ERP techno-functional consulting and data analytics roles, pairing support experience with SQL, Power BI and Python.</p>
-      </div>
-      <div>
-        <h3 style="font-size: 1rem; margin-bottom: 12px; color: var(--electric);">Interests</h3>
-        <div>
-          <span class="badge">ERP Functional Consultant</span>
-          <span class="badge">Application Support</span>
-          <span class="badge">Business Analyst</span>
-          <span class="badge">Data Analyst</span>
-          <span class="badge">Automation</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE & SKILLS -->
-  <section id="experience" class="section container">
-    <p class="section-eyebrow">Experience & Skills</p>
-    <h2 class="section-title">Where I've worked</h2>
-    <div class="grid-2" style="margin-top: 30px;">
-      <div>
-        <div class="timeline-item">
-          <h3>IT Support Executive</h3>
-          <p class="timeline-meta">Wildfox Business Advocacy | May 2026 – Present</p>
-          <ul>
-            <li>L1/L2 support for Ginesys ERP & POS across retail clients.</li>
-            <li>ERP configuration, POS troubleshooting and data reconciliation.</li>
-            <li>Built SQL + Power BI ticket-status reporting for management.</li>
-            <li>Automated purchase-order creation and bulk user creation.</li>
-          </ul>
-        </div>
-        <div class="timeline-item">
-          <h3>Web Development Intern</h3>
-          <p class="timeline-meta">Digital Beam | Apr 2025 – Jun 2025</p>
-          <ul>
-            <li>Built front-end projects in HTML, CSS and JavaScript.</li>
-          </ul>
-        </div>
-      </div>
-      <div>
-        <div class="card" style="margin-bottom: 16px;">
-          <h3 style="font-size: 0.9rem; color: var(--electric); margin-bottom: 8px;">ERP & Support</h3>
-          <span class="badge">Ginesys ERP</span><span class="badge">POS</span><span class="badge">Windows</span><span class="badge">RDP</span><span class="badge">AnyDesk</span>
-        </div>
-        <div class="card" style="margin-bottom: 16px;">
-          <h3 style="font-size: 0.9rem; color: var(--electric); margin-bottom: 8px;">Programming & Data</h3>
-          <span class="badge">Python</span><span class="badge">Java</span><span class="badge">SQL</span><span class="badge">MySQL</span><span class="badge">Pandas</span>
-        </div>
-        <div class="card">
-          <h3 style="font-size: 0.9rem; color: var(--electric); margin-bottom: 8px;">Analytics & Tools</h3>
-          <span class="badge">Power BI</span><span class="badge">Tableau</span><span class="badge">Excel</span><span class="badge">Jira</span><span class="badge">ServiceNow</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS SECTION -->
-  <section id="projects" class="section container">
-    <p class="section-eyebrow">Work</p>
-    <h2 class="section-title">Selected Projects</h2>
-    <div class="grid-2" id="projects-grid" style="margin-top: 30px;">
-      <!-- Projects injected via JS -->
-    </div>
-  </section>
-
-  <!-- LIVE GITHUB SECTION -->
-  <section id="github" class="section container">
-    <p class="section-eyebrow">Live from GitHub</p>
-    <h2 class="section-title">Recent Repositories</h2>
-    <div class="grid-3" id="github-grid" style="margin-top: 30px;">
-      <p style="color: var(--text-muted);">Loading repositories...</p>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="section container" style="text-align: center;">
-    <p class="section-eyebrow">Contact</p>
-    <h2 class="section-title">Let's talk</h2>
-    <p style="color: var(--text-muted); margin-bottom: 24px;">Open to ERP functional, application support, business analyst and data analyst roles.</p>
-    <a href="mailto:dhanushmaranii@gmail.com" class="btn btn-primary">Email Me</a>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <div class="container">
-      <p>© <span id="year"></span> Dhanush M. Built with Vanilla JS.</p>
-    </div>
-  </footer>
-
-  <!-- JAVASCRIPT LOGIC -->
-  <script>
-    // 1. PROJECT DATA (Matches your actual GitHub Repos)
-    const projects = [
-      {
-        title: "Incident Management System",
-        desc: "High-throughput incident ingestion, debouncing and live RCA workflow.",
-        repo: "incident-management-system",
-        tech: ["Node.js", "React", "PostgreSQL", "MongoDB", "Redis", "Docker"]
-      },
-      {
-        title: "RetailIQ — AI Sales & Stock Assistant",
-        desc: "Ask your shop's data a question in four languages. Read-only LLM access via MCP.",
-        repo: "retailiq-app",
-        tech: ["Python", "FastAPI", "SQLite", "Groq", "MCP"]
-      },
-      {
-        title: "Visual Plant Disease Diagnosis",
-        desc: "Flask + TensorFlow screening from leaf images, with PDF reports.",
-        repo: "plant-disease-detection",
-        tech: ["Python", "Flask", "TensorFlow", "MySQL"]
-      },
-      {
-        title: "Sales Forecasting & BI Dashboard",
-        desc: "End-to-end sales analytics: cleaning, EDA, forecasting, dashboards.",
-        repo: "Sales-Forecasting-Business-Intelligence-",
-        tech: ["Python", "Pandas", "SQL", "Power BI"]
-      }
-    ];
-
-    // 2. RENDER PROJECT CARDS
-    const projectGrid = document.getElementById('projects-grid');
-    projects.forEach(p => {
-      const techBadges = p.tech.map(t => `<span class="badge">${t}</span>`).join('');
-      const card = document.createElement('div');
-      card.className = 'card';
-      card.innerHTML = `
-        <div class="project-title">${p.title}</div>
-        <p class="project-desc">${p.desc}</p>
-        <div>${techBadges}</div>
-        <div class="project-links">
-          <a href="https://github.com/dhanushmaranii2604/${p.repo}" target="_blank">View Repository →</a>
-        </div>
-      `;
-      projectGrid.appendChild(card);
-    });
-
-    // 3. FETCH LIVE GITHUB REPOS
-    const githubGrid = document.getElementById('github-grid');
-    const USERNAME = "dhanushmaranii2604";
-
-    fetch(`https://api.github.com/users/${USERNAME}/repos?per_page=100&sort=updated`)
-      .then(res => res.json())
-      .then(data => {
-        if (!Array.isArray(data)) throw new Error("API Limit");
-        
-        // Filter out forks and the profile repo
-        const repos = data
-          .filter(r => !r.fork && r.name !== USERNAME)
-          .slice(0, 6); // Show top 6 recent
-
-        githubGrid.innerHTML = ''; // Clear loading text
-
-        repos.forEach(r => {
-          const repoCard = document.createElement('a');
-          repoCard.href = r.html_url;
-          repoCard.target = "_blank";
-          repoCard.className = 'card repo-card';
-          repoCard.innerHTML = `
-            <div class="repo-name">${r.name}</div>
-            <div class="repo-desc">${r.description || "No description provided."}</div>
-            <div class="repo-stats">
-              <span>${r.language || "Code"}</span>
-              <span>★ ${r.stargazers_count} · ⑂ ${r.forks_count}</span>
-            </div>
-          `;
-          githubGrid.appendChild(repoCard);
-        });
-      })
-      .catch(err => {
-        githubGrid.innerHTML = '<p style="color: var(--text-muted);">Unable to load live repositories (API rate limit).</p>';
-      });
-
-    // 4. SET CURRENT YEAR IN FOOTER
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
-
+  <script src="data.js"></script>
+  <script src="site.js"></script>
 </body>
 </html>
