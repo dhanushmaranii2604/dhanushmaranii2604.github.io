@@ -180,3 +180,8 @@ details.kn summary:after{grid-row:1;grid-column:2}}
 .hero h1.hn{font-size:clamp(3.5rem,8vw,6.5rem);line-height:1.05;margin:0 0 8px;background:linear-gradient(90deg,#22d3ee,#a855f7);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .role{font-size:clamp(1.2rem,2.2vw,1.6rem)}
 .hero .hi{font:700 clamp(2rem,4vw,3rem) Fraunces,Georgia,serif;margin:0}
+
+/* Flagship project: full-width image, no empty space above or below */
+.flag{grid-template-columns:1fr}
+.flag .rimg,.flag .cv{display:block;width:100%;height:auto}
+.flag .cv img{display:block;width:100%;height:auto}
